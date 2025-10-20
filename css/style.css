@@ -550,8 +550,16 @@ body.dark-mode .header_section.scrolled {
   padding: 1.5em;
   margin: 1em auto;
   border-radius: 16px;
-  border: 2px solid #9ed1e2;
-  background: rgba(215, 227, 239,0.4);
+  /* border: 2px solid #9ed1e2; */
+  background: linear-gradient(
+      to bottom,
+      #ffb6c1 0%, /* Light Pink */
+      #e6e6fa 35%, /* Lavender Blush */
+      #b0e0e6 70%, /* Powder Blue */
+      #87ceeb 100% /* Sky Blue */
+    );
+
+  /* background: rgba(215, 227, 239,0.4); */
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
   transition: box-shadow 0.3s ease, transform 0.2s ease;
   box-sizing: border-box;
@@ -616,18 +624,33 @@ body.dark-mode .forum-thread {
 
 /* Specific button styles */
 .forum-category {
-  background: linear-gradient(45deg, rgb(4, 94, 136), rgb(60, 151, 175), rgb(0, 55, 80));
-  color: rgb(219, 219, 219);
+  /* background: linear-gradient(45deg, rgb(4, 94, 136), rgb(60, 151, 175), rgb(0, 55, 80)); */
+  color: white;
+  font-size:20px !important;
+  height:40px;
+  background: linear-gradient(45deg , #5fbae7)
+
 }
 
 .forum-replies {
-  background: linear-gradient(45deg, rgb(225, 143, 143), rgb(93, 0, 0));
-  color: white;
+  /* background: linear-gradient(45deg, rgb(225, 143, 143), rgb(93, 0, 0)); */
+  /* color: white; */
+  color: grey;
+  background:transparent;
+  font-size:16px !important;
+  border-radius:5px !important;
+  box-shadow:none !important;
+  border:1px solid grey;
 }
 
 .forum-date {
-  background: linear-gradient(45deg, rgb(138, 95, 38), rgb(95, 54, 1));
-  color: rgb(219, 219, 219);
+  /* background: linear-gradient(45deg, rgb(138, 95, 38), rgb(95, 54, 1)); */
+  color: grey;
+  background:transparent;
+  font-size:16px !important;
+  border-radius:5px !important;
+  box-shadow:none !important;
+  border:1px solid grey;
 }
 
 /* Responsive tweaks */
